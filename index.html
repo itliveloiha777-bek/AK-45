@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AK45 - Cheksiz Energiya | Abduqodir Husanov</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-box">
+            <div class="loader-logo">AK<span>45</span></div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <nav class="vibrant-nav">
+        <div class="logo">AK<span>45</span></div>
+        <div class="nav-links">
+            <a href="#home">Asosiy</a>
+            <a href="#energy">Energiya</a>
+            <a href="#products">Kolleksiya</a>
+            <a href="#husanov">Husanov 45</a>
+        </div>
+        <button class="btn-glow">BUYURTMA BERISH</button>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="glow-sphere circle-1"></div>
+        <div class="glow-sphere circle-2"></div>
+        
+        <div class="hero-content">
+            <div class="vibrant-badge" data-aos="fade-down">⚡ YANGI DAVR ENERGIYASI</div>
+            <h1 data-aos="fade-right" data-aos-delay="200">LIMITLESS <br><span>ENERGY.</span></h1>
+            <p data-aos="fade-right" data-aos-delay="400">Abduqodir Husanovdan AK45 suvi — maydondagi har bir soniyani nazorat qilishingiz uchun maksimal musaffolik va yorqin kuch balansi!</p>
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
+                <button class="btn-vibrant-primary">HOZIROQ OLISH</button>
+                <button class="btn-vibrant-secondary">TA'Mini BILISH</button>
+            </div>
+        </div>
+
+        <div class="bottle-wrapper" data-aos="zoom-in-left" data-aos-delay="700">
+            <div class="neon-backlight"></div>
+            <img src="https://www.pngmart.com/files/15/Water-Bottle-PNG-Transparent-Image.png" alt="AK45 Suvi" class="vibrant-bottle">
+        </div>
+    </section>
+
+    <section id="energy" class="energy-section">
+        <div class="container">
+            <div class="section-title-box" data-aos="fade-up">
+                <h2>CHAMPION STIMULUS</h2>
+                <p>Nega AK45 oddiy suvlardan ustun?</p>
+            </div>
+            
+            <div class="vibrant-grid">
+                <div class="vibrant-card orange-glow" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-num">01</div>
+                    <h3>Giper Gidratsiya</h3>
+                    <p>Hujayra darajasida tezkor so'rilish. Kuchli chidamlilikni ta'minlaydi.</p>
+                </div>
+                <div class="vibrant-card lime-glow" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-num">02</div>
+                    <h3>Faol Minerallar</h3>
+                    <p>Kaliy, magniy va rux elementlarining yorqin kombinatsiyasi.</p>
+                </div>
+                <div class="vibrant-card purple-glow" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-num">03</div>
+                    <h3>Mutlaq Soflik</h3>
+                    <p>Tabiiy tog' manbalaridan olinib, ultra-zamonaviy texnologiyada qadoqlangan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-wrap">
+            <div class="f-logo">AK<span>45</span></div>
+            <p>Maydon zafarini his qil. Sog'lom turmush tarzi va maksimal natijalar sari.</p>
+            <div class="social-icons">
+                <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        
+        // Preloader tizimi
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                setTimeout(() => preloader.style.display = 'none', 500);
+            }, 1200);
+        });
+    </script>
+</body>
+</html>

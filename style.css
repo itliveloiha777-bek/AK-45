@@ -1,0 +1,194 @@
+:root {
+    --bg-dark: #06070d;
+    --neon-lime: #a3ff00;    /* Yorqin neon yashil */
+    --neon-orange: #ff5e00;  /* Yorqin olovrang */
+    --neon-purple: #9d00ff;  /* Elektr binafsha */
+    --text-white: #ffffff;
+    --text-gray: #808595;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+/* YUKLANISH (PRELOADER) */
+#preloader {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: #000; z-index: 10000; display: flex; justify-content: center; align-items: center;
+    transition: 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.loader-box { text-align: center; }
+.loader-logo {
+    font-family: 'Syne', sans-serif; font-size: 60px; font-weight: 800;
+    letter-spacing: -2px; color: #fff; margin-bottom: 15px;
+}
+.loader-logo span { color: var(--neon-lime); }
+.loader-bar {
+    width: 100px; height: 4px; background: linear-gradient(90deg, var(--neon-orange), var(--neon-lime));
+    border-radius: 2px; animation: load 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes load {
+    0% { width: 20px; }
+    100% { width: 120px; }
+}
+
+/* YORQIN NAVIGATSIYA */
+.vibrant-nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 25px 6%; position: fixed; width: 100%; top: 0; z-index: 999;
+    background: rgba(6, 7, 13, 0.6); backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.logo { font-family: 'Syne', sans-serif; font-size: 32px; font-weight: 800; letter-spacing: -1px; }
+.logo span { color: var(--neon-lime); }
+
+.nav-links a {
+    color: var(--text-gray); text-decoration: none; margin: 0 20px;
+    font-size: 14px; font-weight: 700; text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--neon-lime); }
+
+.btn-glow {
+    background: transparent; border: 2px solid var(--neon-lime); color: var(--neon-lime);
+    padding: 12px 28px; font-weight: 800; font-size: 13px; letter-spacing: 1px;
+    border-radius: 50px; cursor: pointer; transition: 0.3s;
+}
+
+.btn-glow:hover {
+    background: var(--neon-lime); color: #000;
+    box-shadow: 0 0 30px rgba(163, 255, 0, 0.6);
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh; display: flex; align-items: center; justify-content: space-between;
+    padding: 0 8%; position: relative; overflow: hidden;
+}
+
+/* Orqa fondagi yorqin neon sferalar */
+.glow-sphere {
+    position: absolute; border-radius: 50%; filter: blur(140px); opacity: 0.25; z-index: 0;
+}
+.circle-1 { width: 400px; height: 400px; background: var(--neon-orange); top: -10%; right: 10%; }
+.circle-2 { width: 500px; height: 500px; background: var(--neon-lime); bottom: -20%; left: -10%; }
+
+.hero-content { position: relative; z-index: 2; max-width: 650px; }
+
+.vibrant-badge {
+    background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1);
+    color: var(--neon-orange); padding: 8px 16px; border-radius: 50px;
+    font-size: 12px; font-weight: 800; display: inline-block; margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-family: 'Syne', sans-serif; font-size: 90px; font-weight: 800;
+    line-height: 0.9; margin-bottom: 25px; letter-spacing: -3px;
+}
+
+.hero-content h1 span {
+    color: transparent; -webkit-text-stroke: 2px #fff;
+}
+
+.hero-content p { color: var(--text-gray); font-size: 17px; line-height: 1.7; margin-bottom: 40px; }
+
+.hero-actions { display: flex; gap: 20px; }
+
+.btn-vibrant-primary {
+    padding: 18px 38px; background: linear-gradient(135deg, var(--neon-orange), #ff0055);
+    color: #fff; border: none; font-weight: 800; font-size: 14px; border-radius: 8px;
+    cursor: pointer; transition: 0.3s;
+}
+
+.btn-vibrant-primary:hover {
+    transform: translateY(-3px); box-shadow: 0 10px 30px rgba(255, 94, 0, 0.4);
+}
+
+.btn-vibrant-secondary {
+    padding: 18px 38px; background: rgba(255,255,255,0.03); color: #fff;
+    border: 1px solid rgba(255,255,255,0.1); font-weight: 700; font-size: 14px;
+    border-radius: 8px; cursor: pointer; transition: 0.3s; backdrop-filter: blur(5px);
+}
+
+.btn-vibrant-secondary:hover { background: rgba(255,255,255,0.1); }
+
+/* BOTTLE WRAPPER & GLOW */
+.bottle-wrapper { position: relative; z-index: 2; margin-right: 5%; }
+
+.vibrant-bottle {
+    height: 550px; filter: drop-shadow(0 0 40px rgba(163, 255, 0, 0.2));
+    animation: float 4s ease-in-out infinite;
+}
+
+.neon-backlight {
+    position: absolute; width: 200px; height: 400px; background: var(--neon-lime);
+    top: 10%; left: 20%; filter: blur(100px); opacity: 0.4; z-index: -1;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-25px) rotate(3deg); }
+}
+
+/* ENERGY SECTION */
+.energy-section { padding: 120px 8%; background: #0b0c13; position: relative; }
+
+.section-title-box { text-align: center; margin-bottom: 70px; }
+.section-title-box h2 { font-family: 'Syne', sans-serif; font-size: 45px; font-weight: 800; }
+.section-title-box p { color: var(--neon-lime); font-weight: 700; text-transform: uppercase; margin-top: 5px; }
+
+.vibrant-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
+
+.vibrant-card {
+    background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255,255,255,0.04);
+    padding: 50px 40px; border-radius: 24px; position: relative; overflow: hidden;
+}
+
+.card-num {
+    font-family: 'Syne', sans-serif; font-size: 70px; font-weight: 800; opacity: 0.06;
+    position: absolute; top: 10px; right: 20px;
+}
+
+.vibrant-card h3 { font-size: 24px; margin-bottom: 15px; font-weight: 800; }
+.vibrant-card p { color: var(--text-gray); line-height: 1.6; }
+
+/* Har xil kartalarga individual neon chiziqlar */
+.orange-glow:hover { border-color: var(--neon-orange); box-shadow: 0 15px 30px rgba(255, 94, 0, 0.1); }
+.lime-glow:hover { border-color: var(--neon-lime); box-shadow: 0 15px 30px rgba(163, 255, 0, 0.1); }
+.purple-glow:hover { border-color: var(--neon-purple); box-shadow: 0 15px 30px rgba(157, 0, 255, 0.1); }
+
+/* FOOTER */
+footer { padding: 80px 8% 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.02); }
+.f-logo { font-family: 'Syne', sans-serif; font-size: 36px; font-weight: 800; margin-bottom: 20px; }
+.f-logo span { color: var(--neon-orange); }
+footer p { color: var(--text-gray); max-width: 500px; margin: 0 auto 30px; }
+
+.social-icons { display: flex; justify-content: center; gap: 15px; }
+.social-btn {
+    width: 50px; height: 50px; background: rgba(255,255,255,0.03); border-radius: 50%;
+    display: flex; justify-content: center; align-items: center; color: #fff;
+    text-decoration: none; transition: 0.3s; font-size: 18px;
+}
+.social-btn:hover { background: var(--neon-lime); color: #000; transform: translateY(-3px); }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .hero { flex-direction: column; text-align: center; height: auto; padding-top: 160px; padding-bottom: 80px; }
+    .hero-content h1 { font-size: 60px; }
+    .hero-actions { justify-content: center; }
+    .bottle-wrapper { margin-right: 0; margin-top: 60px; }
+    .vibrant-bottle { height: 380px; }
+}
